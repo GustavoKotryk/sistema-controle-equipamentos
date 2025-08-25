@@ -1,2 +1,11 @@
+import view.InterfaceUsuario;
+
 public class Main {
+
+    public static class main {
+        public static void main(String[] args) {
+            InterfaceUsuario interfaceUsuario = new InterfaceUsuario();
+            interfaceUsuario.iniciar();
+        }
+    }
 }
